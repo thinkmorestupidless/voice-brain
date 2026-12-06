@@ -18,7 +18,7 @@ the Developer Certificate of Origin 1.1) and the issue forms that GitHub shows o
 `voice-website`, shared with the ankka family (2026-12-06). Neither repository carries its own.
 
 `main` is protected on both since 2026-12-06: changes by pull request only, administrators
-included, signed commits required (a merge made by GitHub is signed), no force push. voice requires
+included, no force push; signed commits are not required. voice requires
 `service`, `web` and `features` on a head up to date with `main`; voice-website has no check on a
 pull request, so none is required, and a merge to `main` is still what deploys it.
 
