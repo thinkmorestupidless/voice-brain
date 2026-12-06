@@ -13,6 +13,10 @@ Status as of 2026-10-19.
 Mapped in `ankka-brain`: `ankka` (the platform voice runs on) and `ankka-reasoning` (the evidence
 service it calls). Their pins are in `../family.md`.
 
+`thinkmorestupidless/.github` holds the security policy, the contributing page (contributions under
+the Developer Certificate of Origin 1.1) and the issue forms that GitHub shows on `voice` and
+`voice-website`, shared with the ankka family (2026-12-06). Neither repository carries its own.
+
 ## Stage legend
 - **designing**: docs and specs only, nothing runs
 - **building**: code exists, no release
