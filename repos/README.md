@@ -17,6 +17,11 @@ service it calls). Their pins are in `../family.md`.
 the Developer Certificate of Origin 1.1) and the issue forms that GitHub shows on `voice` and
 `voice-website`, shared with the ankka family (2026-12-06). Neither repository carries its own.
 
+`main` is protected on both since 2026-12-06: changes by pull request only, administrators
+included, signed commits required (a merge made by GitHub is signed), no force push. voice requires
+`service`, `web` and `features` on a head up to date with `main`; voice-website has no check on a
+pull request, so none is required, and a merge to `main` is still what deploys it.
+
 ## Stage legend
 - **designing**: docs and specs only, nothing runs
 - **building**: code exists, no release
